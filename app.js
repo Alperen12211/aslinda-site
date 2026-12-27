@@ -64,7 +64,8 @@
   // ---- style showcase (the clips are the product's own output)
   var clips = {
     belgesel: ["medya/belgesel.mp4", "medya/belgesel.jpg", "Belgesel tarzı: gerçek görsellerle.", "Belgesel tarzı örnek video"],
-    cizim: ["medya/cizim.mp4", "medya/cizim.jpg", "Çizim tarzı: çizgi karakterlerle.", "Çizim tarzı örnek video"],
+    cizim: ["medya/cizim.mp4", "medya/cizim.jpg", "Çizim tarzı: üç boyutlu çizgi film.", "Çizim tarzı örnek video"],
+    serbest: ["medya/serbest.mp4", "medya/serbest.jpg", "İstek: “kara tahtaya tebeşirle çizilmiş gibi olsun.”", "Claude çizsin tarzı örnek video"],
     karma: ["medya/karma.mp4", "medya/karma.jpg", "Karma tarzı: hızlı şablon sahneler.", "Karma tarzı örnek video"],
     motion: ["medya/motion.mp4", "medya/motion.jpg", "Motion tarzı: kinetik yazı ve efektler.", "Motion tarzı örnek video"],
     arayuz: ["medya/arayuz.mp4", "medya/arayuz.jpg", "Arayüz tarzı: telefon ekranı kartları.", "Arayüz tarzı örnek video"]
